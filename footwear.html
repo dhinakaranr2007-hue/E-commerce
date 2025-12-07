@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Footwear - GRID LUXE Collection</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* Product Page Specific Styles */
+        body {
+            background-color: #f9fafb;
+            color: #1f2937;
+        }
+        .product-header {
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+        }
+        /* Ensures smooth scaling and visibility for product cards */
+        .product-card {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            opacity: 1; 
+            transform: none;
+        }
+        /* New style for products hidden by filter */
+        .hidden-product {
+            display: none;
+        }
+    </style>
+</head>
+<body data-page="product-list-simple">
+    <header class="product-header bg-white py-4 border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
+            <a href="index.html" class="back-link text-gray-600 hover:text-black text-sm font-medium">
+                &larr; Back to Categories
+            </a>
+           <h1 class="text-3xl font-extrabold text-gray-900 font-serif">GRID LUXE Footwear Collection</h1>
+            <div class="w-64"></div> 
+        </div>
+    </header>
+
+    <main class="product-catalog max-w-7xl mx-auto py-8 px-4 sm:px-6 lg:px-8">
+        
+        <div class="filter-controls mb-8 p-4 bg-white shadow-lg rounded-lg border border-gray-100 flex flex-col md:flex-row justify-between items-center gap-4">
+            
+            <div class="w-full md:w-1/3">
+                <div class="relative">
+                    <input type="text" id="product-search" placeholder="Search product names..." class="w-full pl-10 pr-4 py-2 border border-gray-300 rounded-lg focus:ring-1 focus:ring-gray-900 focus:border-gray-900 transition duration-200">
+                    <i class="fas fa-search absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400"></i>
+                </div>
+            </div>
+
+            <div class="w-full md:w-1/4">
+                <select id="price-filter" class="w-full p-2 border border-gray-300 rounded-lg bg-white appearance-none focus:ring-1 focus:ring-gray-900 focus:border-gray-900">
+    <option value="all">Filter by Price Range</option>
+    <option value="low">Under ₹3,000</option>
+    <option value="mid">₹3,000 - ₹6,000</option>
+    <option value="high">Over ₹6,000</option>
+</select>
+</div>
+
+            <div class="w-full md:w-1/4">
+                <select id="rating-filter" class="w-full p-2 border border-gray-300 rounded-lg bg-white appearance-none focus:ring-1 focus:ring-gray-900 focus:border-gray-900">
+                    <option value="all">Filter by Rating</option>
+                    <option value="5">★★★★★ Only</option>
+                    <option value="4">★★★★☆ & Up</option>
+                    <option value="3">★★★☆☆ & Up</option>
+                </select>
+            </div>
+            
+        </div>
+        <section class="product-grid" id="product-list">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+            
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="18500" data-rating="5">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/footwear_samples/classic_oxford.jpg" alt="Classic Leather Oxford" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="text-lg font-semibold text-gray-900 truncate">Classic Leather Oxford</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹18,500</p>
+                        <div class="text-yellow-500 mb-3">★★★★★</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="9900" data-rating="4">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/footwear_samples/white_minimalist_sneaker.jpg" alt="Minimalist White Sneaker" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="text-lg font-semibold text-gray-900 truncate">Minimalist White Leather Sneaker</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹9,900</p>
+                        <div class="text-yellow-500 mb-3">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="14200" data-rating="4">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/footwear_samples/suede_desert_boots.jpg" alt="Suede Desert Boots" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="text-lg font-semibold text-gray-900 truncate">Premium Suede Desert Boot</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹14,200</p>
+                        <div class="text-yellow-500 mb-3">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="22900" data-rating="5">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/footwear_samples/tassel_loafer.jpg" alt="Loafer with Tassel" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="text-lg font-semibold text-gray-900 truncate">Polished Leather Tassel Loafer</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹22,900</p>
+                        <div class="text-yellow-500 mb-3">★★★★★</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="11500" data-rating="4">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/footwear_samples/technical_running_shoe.jpg" alt="Technical Running Shoe" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="text-lg font-semibold text-gray-900 truncate">High-Performance Running Trainer</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹11,500</p>
+                        <div class="text-yellow-500 mb-3">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="25000" data-rating="5">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/footwear_samples/black_chelsea_boot.jpg" alt="Black Chelsea Boot" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="text-lg font-semibold text-gray-900 truncate">Full-Grain Leather Chelsea Boot</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹25,000</p>
+                        <div class="text-yellow-500 mb-3">★★★★★</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="20800" data-rating="4">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/footwear_samples/monk_strap_shoe.jpg" alt="Monk Strap Dress Shoe" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="text-lg font-semibold text-gray-900 truncate">Double Monk Strap Shoe</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹20,800</p>
+                        <div class="text-yellow-500 mb-3">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="7100" data-rating="3">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/footwear_samples/canvas_espadrille.jpg" alt="Canvas Espadrilles" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="text-lg font-semibold text-gray-900 truncate">Woven Canvas Espadrilles</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹7,100</p>
+                        <div class="text-yellow-500 mb-3">★★★☆☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="13500" data-rating="4">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/footwear_samples/high_top_suede_sneaker.jpg" alt="High-Top Suede Sneaker" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="text-lg font-semibold text-gray-900 truncate">Suede High-Top Casual Sneaker</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹13,500</p>
+                        <div class="text-yellow-500 mb-3">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="16900" data-rating="5">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/footwear_samples/tumbled_derby.jpg" alt="Tumbled Leather Derby" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="text-lg font-semibold text-gray-900 truncate">Tumbled Leather Derby Shoe</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹16,900</p>
+                        <div class="text-yellow-500 mb-3">★★★★★</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="12400" data-rating="4">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/footwear_samples/driving_moccasin.jpg" alt="Luxury Driving Moccasin" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="text-lg font-semibold text-gray-900 truncate">Luxury Suede Driving Moccasin</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹12,400</p>
+                        <div class="text-yellow-500 mb-3">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="19700" data-rating="5">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/footwear_samples/chunky_hiker_boot.jpg" alt="Chunky Sole Hiker" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="text-lg font-semibold text-gray-900 truncate">Chunky Sole Leather Hiker Boot</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹19,700</p>
+                        <div class="text-yellow-500 mb-3">★★★★★</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="8500" data-rating="4">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/footwear_samples/woven_slip_on.jpg" alt="Slip-on Woven Sandal" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="text-lg font-semibold text-gray-900 truncate">Woven Leather Slip-on Sandal</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹8,500</p>
+                        <div class="text-yellow-500 mb-3">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="24900" data-rating="5">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/footwear_samples/wingtip_brogue.jpg" alt="Polished Wingtip Brogue" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="text-lg font-semibold text-gray-900 truncate">Polished Leather Wingtip Brogue</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹24,900</p>
+                        <div class="text-yellow-500 mb-3">★★★★★</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="10500" data-rating="3">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/footwear_samples/vintage_basketball_sneaker.jpg" alt="Vintage Basketball Sneaker" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="text-lg font-semibold text-gray-900 truncate">Vintage Basketball High-Top</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹10,500</p>
+                        <div class="text-yellow-500 mb-3">★★★☆☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="17300" data-rating="4">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/footwear_samples/nubuck_chukka_boot.jpg" alt="Nubuck Chukka Boot" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="text-lg font-semibold text-gray-900 truncate">Nubuck Leather Chukka Boot</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹17,300</p>
+                        <div class="text-yellow-500 mb-3">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+    <script src="main.js"></script>
+</body>
+</html>

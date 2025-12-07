@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GRID LUXE | Premium E-Commerce Hub</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* Embed Custom Fonts and variables for a brighter, refined look (Saks Aesthetic) */
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;600&display=swap');
+        
+        :root {
+            --primary-color: #000000; 	 /* Black */
+            --secondary-color: #666666; 	 /* Soft Gray for secondary text */
+            --bg-light: #ffffff; 	 	 /* White background */
+            --header-bg: #f5f5f5; 	 	 /* Very light gray for header contrast */
+            --font-serif: 'Playfair Display', serif;
+            --font-sans: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-[var(--bg-light)] text-gray-900 font-sans" data-page="landing">
+    
+    <header class="fixed top-0 left-0 w-full z-50 bg-[var(--header-bg)]/90 backdrop-blur-sm shadow-sm transition-all duration-500 h-20 border-b border-gray-200" id="main-header">
+        <div class="max-w-7xl mx-auto h-full flex items-center justify-between px-6 lg:px-8">
+            <a href="index.html" class="text-3xl font-serif text-[var(--primary-color)] tracking-widest hover:text-[var(--secondary-color)] transition duration-300">GRID LUXE</a>
+            <nav class="hidden md:flex space-x-8 text-lg" id="nav-menu">
+                <a href="shirts.html" class="nav-link text-gray-700">Shirts</a>
+                <a href="tshirts.html" class="nav-link text-gray-700">T-Shirts</a>
+                <a href="pants.html" class="nav-link text-gray-700">Pants</a>
+                <a href="footwear.html" class="nav-link text-gray-700">Footwear</a>
+                <a href="watches.html" class="nav-link text-gray-700">Watches</a>
+                <a href="perfumy.html" class="nav-link text-gray-700">Perfume</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="relative h-screen flex items-end justify-center overflow-hidden pt-20" id="hero">
+            <div class="hero-bg absolute inset-0 z-0" style="background-image: url('images/hero_background_bright.jpg');"></div>
+            <div class="relative z-10 text-center mb-20 p-8 bg-white/50 backdrop-blur-sm hero-text-box">
+                <h1 class="text-7xl lg:text-9xl font-serif text-[var(--primary-color)] mb-6 tracking-tight hero-title-text" data-depth="0.15">
+                    The Modern Edit
+                </h1>
+                <p class="text-2xl font-light text-[var(--primary-color)] hero-subtitle-text" data-depth="0.30">
+                    Curated collections of timeless style.
+                </p>
+                <a href="#collections" class="mt-6 inline-block px-8 py-3 border border-black text-black font-semibold hover:bg-black hover:text-white transition duration-300">
+                    Discover More
+                </a>
+            </div>
+        </section>
+
+        <section class="max-w-7xl mx-auto py-24 px-6 lg:px-8" id="collections">
+            <h2 class="text-5xl font-serif text-center mb-16 text-[var(--primary-color)]">
+                Shop By Category
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                
+                <a href="tshirts.html" class="category-card" data-category="tshirts">
+                    <div class="card-bg-mockup" style="background-image: url('images/mockups/tshirt_mockup.jpg');"></div>
+                    <div class="card-content">
+                        <i class="fas fa-tshirt text-4xl mb-3 text-[var(--primary-color)]"></i>
+                        <h3 class="text-3xl font-serif">T-Shirts</h3>
+                        <p class="text-sm mt-1">Refined casual wear.</p>
+                    </div>
+                </a>
+                
+                <a href="shirts.html" class="category-card" data-category="shirts">
+                    <div class="card-bg-mockup" style="background-image: url('images/mockups/shirt_mockup.jpg');"></div>
+                    <div class="card-content">
+                        <i class="fas fa-magic text-4xl mb-3 text-[var(--primary-color)]"></i>
+                        <h3 class="text-3xl font-serif">Shirts</h3>
+                        <p class="text-sm mt-1">Tailored for distinction.</p>
+                    </div>
+                </a>
+                
+                <a href="pants.html" class="category-card" data-category="pants">
+                    <div class="card-bg-mockup" style="background-image: url('images/mockups/pants_mockup.jpg');"></div>
+                    <div class="card-content">
+                        <i class="fas fa-shoe-prints text-4xl mb-3 text-[var(--primary-color)]"></i>
+                        <h3 class="text-3xl font-serif">Pants</h3>
+                        <p class="text-sm mt-1">Foundation of the look.</p>
+                    </div>
+                </a>
+                
+                <a href="footwear.html" class="category-card" data-category="footwear">
+                    <div class="card-bg-mockup" style="background-image: url('images/mockups/footwear_mockup.jpg');"></div>
+                    <div class="card-content">
+                        <i class="fas fa-running text-4xl mb-3 text-[var(--primary-color)]"></i>
+                        <h3 class="text-3xl font-serif">Footwear</h3>
+                        <p class="text-sm mt-1">Step into luxury.</p>
+                    </div>
+                </a>
+                
+                <a href="watches.html" class="category-card" data-category="watches">
+                    <div class="card-bg-mockup" style="background-image: url('images/mockups/watch_mockup.jpg');"></div>
+                    <div class="card-content">
+                        <i class="fas fa-clock text-4xl mb-3 text-[var(--primary-color)]"></i>
+                        <h3 class="text-3xl font-serif">Watches</h3>
+                        <p class="text-sm mt-1">Precision and heritage.</p>
+                    </div>
+                </a>
+                
+                <a href="perfumy.html" class="category-card" data-category="perfume">
+                    <div class="card-bg-mockup" style="background-image: url('images/mockups/perfume_mockup.jpg');"></div>
+                    <div class="card-content">
+                        <i class="fas fa-flask text-4xl mb-3 text-[var(--primary-color)]"></i>
+                        <h3 class="text-3xl font-serif">Perfume</h3>
+                        <p class="text-sm mt-1">Your signature scent.</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>

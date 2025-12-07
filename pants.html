@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pants - GRID LUXE Collection</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* Product Page Specific Styles */
+        body {
+            background-color: #f9fafb;
+            color: #1f2937;
+        }
+        .product-header {
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+        }
+        /* Ensures smooth scaling and visibility for product cards */
+        .product-card {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            opacity: 1; 
+            transform: none;
+        }
+        /* New style for products hidden by filter */
+        .hidden-product {
+            display: none;
+        }
+    </style>
+</head>
+<body data-page="product-list-simple">
+    <header class="product-header bg-white py-4 border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
+            <a href="index.html" class="back-link text-gray-600 hover:text-black text-sm font-medium">
+                &larr; Back to Categories
+            </a>
+           <h1 class="text-3xl font-extrabold text-gray-900 font-serif">GRID LUXE Pants Collection</h1>
+            <div class="w-64"></div> 
+        </div>
+    </header>
+
+    <main class="product-catalog max-w-7xl mx-auto py-8 px-4 sm:px-6 lg:px-8">
+        
+        <div class="filter-controls mb-8 p-4 bg-white shadow-lg rounded-lg border border-gray-100 flex flex-col md:flex-row justify-between items-center gap-4">
+            
+            <div class="w-full md:w-1/3">
+                <div class="relative">
+                    <input type="text" id="product-search" placeholder="Search product names..." class="w-full pl-10 pr-4 py-2 border border-gray-300 rounded-lg focus:ring-1 focus:ring-gray-900 focus:border-gray-900 transition duration-200">
+                    <i class="fas fa-search absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400"></i>
+                </div>
+            </div>
+
+            <div class="w-full md:w-1/4">
+                <select id="price-filter" class="w-full p-2 border border-gray-300 rounded-lg bg-white appearance-none focus:ring-1 focus:ring-gray-900 focus:border-gray-900">
+    <option value="all">Filter by Price Range</option>
+    <option value="low">Under ₹3,000</option>
+    <option value="mid">₹3,000 - ₹6,000</option>
+    <option value="high">Over ₹6,000</option>
+</select>
+</div>
+
+            <div class="w-full md:w-1/4">
+                <select id="rating-filter" class="w-full p-2 border border-gray-300 rounded-lg bg-white appearance-none focus:ring-1 focus:ring-gray-900 focus:border-gray-900">
+                    <option value="all">Filter by Rating</option>
+                    <option value="5">★★★★★ Only</option>
+                    <option value="4">★★★★☆ & Up</option>
+                    <option value="3">★★★☆☆ & Up</option>
+                </select>
+            </div>
+            
+        </div>
+        <section class="product-grid" id="product-list">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+            
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="8500" data-rating="5">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/pants_samples/wool_trousers_grey.jpg" alt="Classic Wool Trousers" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name text-lg font-semibold text-gray-900 truncate">Classic Wool Trousers</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹8,500</p>
+                        <div class="text-yellow-500 mb-3">★★★★★</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="11200" data-rating="4">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/pants_samples/selvedge_denim_blue.jpg" alt="Slim Fit Selvedge Denim" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name text-lg font-semibold text-gray-900 truncate">Slim Fit Selvedge Denim</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹11,200</p>
+                        <div class="text-yellow-500 mb-3">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="7900" data-rating="4">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/pants_samples/linen_trousers_beige.jpg" alt="High-Waisted Linen Trousers" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name text-lg font-semibold text-gray-900 truncate">High-Waisted Linen Trousers</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹7,900</p>
+                        <div class="text-yellow-500 mb-3">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="14500" data-rating="5">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/pants_samples/technical_cargo_black.jpg" alt="Technical Cargo Pants" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name text-lg font-semibold text-gray-900 truncate">Technical Waterproof Cargo</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹14,500</p>
+                        <div class="text-yellow-500 mb-3">★★★★★</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="9800" data-rating="4">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/pants_samples/pleated_chinos_khaki.jpg" alt="Pleated Cotton Chinos" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name text-lg font-semibold text-gray-900 truncate">Pleated Cotton Chinos</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹9,800</p>
+                        <div class="text-yellow-500 mb-3">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="8900" data-rating="3">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/pants_samples/white_denim_straight.jpg" alt="White Denim Straight Cut" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name text-lg font-semibold text-gray-900 truncate">White Denim Straight Cut</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹8,900</p>
+                        <div class="text-yellow-500 mb-3">★★★☆☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="12100" data-rating="5">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/pants_samples/velvet_slim_black.jpg" alt="Velvet Slim Fit Pants" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name text-lg font-semibold text-gray-900 truncate">Velvet Slim Fit Pants</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹12,100</p>
+                        <div class="text-yellow-500 mb-3">★★★★★</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="10500" data-rating="4">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/pants_samples/wide_corduroy_brown.jpg" alt="Wide Leg Corduroy" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name text-lg font-semibold text-gray-900 truncate">Wide Leg Corduroy Trousers</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹10,500</p>
+                        <div class="text-yellow-500 mb-3">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="13200" data-rating="5">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/pants_samples/silk_jogger_navy.jpg" alt="Jogger Silk Blend" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name text-lg font-semibold text-gray-900 truncate">Silk Blend Drawstring Jogger</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹13,200</p>
+                        <div class="text-yellow-500 mb-3">★★★★★</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="9900" data-rating="4">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/pants_samples/dress_pants_tapered.jpg" alt="Tapered Fit Dress Pants" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name text-lg font-semibold text-gray-900 truncate">Tapered Fit Dress Pants</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹9,900</p>
+                        <div class="text-yellow-500 mb-3">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="15000" data-rating="5">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/pants_samples/dark_wash_denim.jpg" alt="Dark Wash Japanese Denim" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name text-lg font-semibold text-gray-900 truncate">Dark Wash Japanese Denim</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹15,000</p>
+                        <div class="text-yellow-500 mb-3">★★★★★</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="8100" data-rating="4">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/pants_samples/cropped_textured_grey.jpg" alt="Cropped Textured Trousers" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name text-lg font-semibold text-gray-900 truncate">Cropped Textured Trousers</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹8,100</p>
+                        <div class="text-yellow-500 mb-3">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="11900" data-rating="4">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/pants_samples/lightweight_track_black.jpg" alt="Lightweight Track Pants" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name text-lg font-semibold text-gray-900 truncate">Lightweight Technical Track Pants</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹11,900</p>
+                        <div class="text-yellow-500 mb-3">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="14800" data-rating="5">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/pants_samples/houndstooth_wool.jpg" alt="Houndstooth Wool Pants" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name text-lg font-semibold text-gray-900 truncate">Houndstooth Wool Trousers</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹14,800</p>
+                        <div class="text-yellow-500 mb-3">★★★★★</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="6500" data-rating="4">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/pants_samples/washed_shorts_green.jpg" alt="Washed Cotton Shorts" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name text-lg font-semibold text-gray-900 truncate">Washed Cotton Drawstring Shorts</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹6,500</p>
+                        <div class="text-yellow-500 mb-3">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="10950" data-rating="4">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/pants_samples/raw_edge_relaxed.jpg" alt="Raw Edge Relaxed Jeans" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name text-lg font-semibold text-gray-900 truncate">Raw Edge Relaxed Fit Jeans</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹10,950</p>
+                        <div class="text-yellow-500 mb-3">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shirts - GRID LUXE Collection</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* Product Page Specific Styles (Maintains bright aesthetic) */
+        body {
+            background-color: #f9fafb;
+            color: #1f2937;
+        }
+        .product-header {
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+        }
+        .product-card {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            opacity: 1; 
+            transform: none;
+        }
+        /* New style for products hidden by filter */
+        .hidden-product {
+            display: none;
+        }
+    </style>
+</head>
+<body data-page="product-list-simple">
+    <header class="product-header bg-white py-4 border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
+            <a href="index.html" class="back-link text-gray-600 hover:text-black text-sm font-medium">
+                &larr; Back to Categories
+            </a>
+           <h1 class="text-3xl font-extrabold text-gray-900 font-serif">GRID LUXE Shirt Collection</h1>
+            <div class="w-64"></div> 
+        </div>
+    </header>
+
+    <main class="product-catalog max-w-7xl mx-auto py-8 px-4 sm:px-6 lg:px-8">
+        
+        <div class="filter-controls mb-8 p-4 bg-white shadow-lg rounded-lg border border-gray-100 flex flex-col md:flex-row justify-between items-center gap-4">
+            
+            <div class="w-full md:w-1/3">
+                <div class="relative">
+                    <input type="text" id="product-search" placeholder="Search product names..." class="w-full pl-10 pr-4 py-2 border border-gray-300 rounded-lg focus:ring-1 focus:ring-gray-900 focus:border-gray-900 transition duration-200">
+                    <i class="fas fa-search absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400"></i>
+                </div>
+            </div>
+
+             <div class="w-full md:w-1/4">
+                <select id="price-filter" class="w-full p-2 border border-gray-300 rounded-lg bg-white appearance-none focus:ring-1 focus:ring-gray-900 focus:border-gray-900">
+    <option value="all">Filter by Price Range</option>
+    <option value="low">Under ₹3,000</option>
+    <option value="mid">₹3,000 - ₹6,000</option>
+    <option value="high">Over ₹6,000</option>
+</select>
+</div>
+
+            <div class="w-full md:w-1/4">
+                 <select id="rating-filter" class="w-full p-2 border border-gray-300 rounded-lg bg-white appearance-none focus:ring-1 focus:ring-gray-900 focus:border-gray-900">
+                    <option value="all">Filter by Rating</option>
+                    <option value="5">★★★★★ Only</option>
+                    <option value="4">★★★★☆ & Up</option>
+                    <option value="3">★★★☆☆ & Up</option>
+                </select>
+            </div>
+            
+        </div>
+        
+        <section class="product-grid" id="product-list">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6" id="products-container">
+            
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="3900" data-rating="5">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/shirt_samples/oxford_white.jpg" alt="Classic White Oxford Shirt" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name text-lg font-semibold text-gray-900 truncate">Classic White Oxford</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹3,900</p>
+                        <div class="text-yellow-500 mb-3">★★★★★</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="4250" data-rating="4">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/shirt_samples/linen_navy.jpg" alt="Navy Linen Button-Down" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name text-lg font-semibold text-gray-900 truncate">Navy Linen Shirt</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹4,250</p>
+                        <div class="text-yellow-500 mb-3">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="5100" data-rating="5">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/shirt_samples/dress_black.jpg" alt="Slim Fit Black Dress Shirt" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name text-lg font-semibold text-gray-900 truncate">Slim Fit Black Dress Shirt</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹5,100</p>
+                        <div class="text-yellow-500 mb-3">★★★★★</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="3499" data-rating="4">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/shirt_samples/flannel_check.jpg" alt="Flannel Check Shirt" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name text-lg font-semibold text-gray-900 truncate">Red & Grey Flannel</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹3,499</p>
+                        <div class="text-yellow-500 mb-3">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="4800" data-rating="4">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/shirt_samples/denim_western.jpg" alt="Denim Western Shirt" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name text-lg font-semibold text-gray-900 truncate">Faded Denim Western</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹4,800</p>
+                        <div class="text-yellow-500 mb-3">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="4100" data-rating="4">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/shirt_samples/oxford_blue.jpg" alt="Light Blue Pinpoint Oxford" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name text-lg font-semibold text-gray-900 truncate">Blue Pinpoint Oxford</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹4,100</p>
+                        <div class="text-yellow-500 mb-3">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="3750" data-rating="3">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/shirt_samples/utility_green.jpg" alt="Military Green Utility Shirt" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name text-lg font-semibold text-gray-900 truncate">Military Utility Shirt</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹3,750</p>
+                        <div class="text-yellow-500 mb-3">★★★☆☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="2950" data-rating="4">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/shirt_samples/printed_abstract.jpg" alt="Abstract Printed Vacation Shirt" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name text-lg font-semibold text-gray-900 truncate">Abstract Print Vacation</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹2,950</p>
+                        <div class="text-yellow-500 mb-3">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="5500" data-rating="5">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/shirt_samples/corduroy_brown.jpg" alt="Corduroy Overshirt Brown" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name text-lg font-semibold text-gray-900 truncate">Brown Corduroy Overshirt</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹5,500</p>
+                        <div class="text-yellow-500 mb-3">★★★★★</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="4600" data-rating="4">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/shirt_samples/tencel_grey.jpg" alt="Tencel Relaxed Fit Shirt Grey" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name text-lg font-semibold text-gray-900 truncate">Tencel Relaxed Fit</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹4,600</p>
+                        <div class="text-yellow-500 mb-3">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="3850" data-rating="4">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/shirt_samples/grandad_collar.jpg" alt="Grandad Collar Shirt White" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name text-lg font-semibold text-gray-900 truncate">Grandad Collar White</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹3,850</p>
+                        <div class="text-yellow-500 mb-3">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="2990" data-rating="4">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/shirt_samples/ss_geo_print.jpg" alt="Short Sleeve Geometric Print Shirt" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name text-lg font-semibold text-gray-900 truncate">Geo Print SS Shirt</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹2,990</p>
+                        <div class="text-yellow-500 mb-3">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="4050" data-rating="4">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/shirt_samples/chambray.jpg" alt="Chambray Work Shirt" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name text-lg font-semibold text-gray-900 truncate">Classic Chambray Workwear</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹4,050</p>
+                        <div class="text-yellow-500 mb-3">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="6500" data-rating="5">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/shirt_samples/suede_charcoal.jpg" alt="Suede Overshirt Charcoal" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name text-lg font-semibold text-gray-900 truncate">Charcoal Suede Overshirt</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹6,500</p>
+                        <div class="text-yellow-500 mb-3">★★★★★</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="3200" data-rating="4">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/shirt_samples/seersucker_pink.jpg" alt="Pink Striped Seersucker" class="w-full h-72 object-cover">
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name text-lg font-semibold text-gray-900 truncate">Pink Seersucker Stripe</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹3,200</p>
+                        <div class="text-yellow-500 mb-3">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="4300" data-rating="4">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/shirt_samples/oversized_plaid.jpg" alt="Oversized Plaid Shirt" class="w-full h-72 object-cover">
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name text-lg font-semibold text-gray-900 truncate">Oversized Winter Plaid</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹4,300</p>
+                    <div class="text-yellow-500 mb-3">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="6990" data-rating="5">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/shirt_samples/silk_pattern.jpg" alt="Silk Blend Patterned Shirt" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name text-lg font-semibold text-gray-900 truncate">Silk Blend Abstract Print</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹6,990</p>
+                        <div class="text-yellow-500 mb-3">★★★★★</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="3050" data-rating="4">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/shirt_samples/poplin_blue.jpg" alt="Poplin Solid Blue Shirt" class="w-full h-72 object-cover">
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name text-lg font-semibold text-gray-900 truncate">Solid Sky Blue Poplin</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹3,050</p>
+                        <div class="text-yellow-500 mb-3">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="5200" data-rating="4">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/shirt_samples/knit_ls.jpg" alt="Long Sleeve Knit Shirt" class="w-full h-72 object-cover">
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name text-lg font-semibold text-gray-900 truncate">Knitted Long Sleeve Shirt</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹5,200</p>
+                        <div class="text-yellow-500 mb-3">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="5999" data-rating="4">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/shirt_samples/shacket_black.jpg" alt="Oversized Black Shirt Jacket" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name text-lg font-semibold text-gray-900 truncate">Black Oversized Shacket</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹5,999</p>
+                        <div class="text-yellow-500 mb-3">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Watches - GRID LUXE Collection</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* Product Page Specific Styles (Maintains bright aesthetic) */
+        body {
+            background-color: #f9fafb;
+            color: #1f2937;
+        }
+        .product-header {
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+        }
+        .product-card {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            opacity: 1; 
+            transform: none;
+        }
+        /* New style for products hidden by filter */
+        .hidden-product {
+            display: none;
+        }
+    </style>
+</head>
+<body data-page="product-list-simple">
+    <header class="product-header bg-white py-4 border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
+            <a href="index.html" class="back-link text-gray-600 hover:text-black text-sm font-medium">
+                &larr; Back to Categories
+            </a>
+           <h1 class="text-3xl font-extrabold text-gray-900 font-serif">GRID LUXE Watch Collection</h1>
+            <div class="w-64"></div> 
+        </div>
+    </header>
+
+    <main class="product-catalog max-w-7xl mx-auto py-8 px-4 sm:px-6 lg:px-8">
+        
+        <div class="filter-controls mb-8 p-4 bg-white shadow-lg rounded-lg border border-gray-100 flex flex-col md:flex-row justify-between items-center gap-4">
+            
+            <div class="w-full md:w-1/3">
+                <div class="relative">
+                    <input type="text" id="product-search" placeholder="Search watch models..." class="w-full pl-10 pr-4 py-2 border border-gray-300 rounded-lg">
+                    <i class="fas fa-search absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400"></i>
+                </div>
+            </div>
+
+            <div class="w-full md:w-1/4">
+                <select id="price-filter" class="w-full p-2 border border-gray-300 rounded-lg bg-white appearance-none focus:ring-1 focus:ring-gray-900 focus:border-gray-900">
+    <option value="all">Filter by Price Range</option>
+    <option value="low">Under ₹3,000</option>
+    <option value="mid">₹3,000 - ₹6,000</option>
+    <option value="high">Over ₹6,000</option>
+</select>
+</div>
+
+            <div class="w-full md:w-1/4">
+                 <select id="rating-filter" class="w-full p-2 border border-gray-300 rounded-lg bg-white">
+                    <option value="all">Filter by Rating</option>
+                    <option value="5">★★★★★ Only</option>
+                    <option value="4">★★★★☆ & Up</option>
+                    <option value="3">★★★☆☆ & Up</option>
+                </select>
+            </div>
+            
+        </div>
+        
+        <section class="product-grid" id="product-list">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6" id="products-container">
+            
+                <!-- 1 -->
+                <div class="product-card" data-price="3900" data-rating="5">
+                    <div class="relative group">
+                        <img src="images/watch_samples/classic_silver.jpg" alt="Classic Silver Analog Watch" class="w-full h-72 object-cover">
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name">Classic Silver Analog</h3>
+                        <p class="text-2xl font-bold">₹3,900</p>
+                        <div class="text-yellow-500">★★★★★</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- 2 -->
+                <div class="product-card" data-price="4250" data-rating="4">
+                    <div class="relative group">
+                        <img src="images/watch_samples/navy_leather.jpg" alt="Navy Leather Strap Watch" class="w-full h-72 object-cover">
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name">Navy Leather Strap Watch</h3>
+                        <p class="text-2xl font-bold">₹4,250</p>
+                        <div class="text-yellow-500">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- 3 -->
+                <div class="product-card" data-price="5100" data-rating="5">
+                    <div class="relative group">
+                        <img src="images/watch_samples/black_premium.jpg" alt="Premium Black Chronograph" class="w-full h-72 object-cover">
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name">Premium Black Chronograph</h3>
+                        <p class="text-2xl font-bold">₹5,100</p>
+                        <div class="text-yellow-500">★★★★★</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- 4 -->
+                <div class="product-card" data-price="3499" data-rating="4">
+                    <div class="relative group">
+                        <img src="images/watch_samples/vintage_brown.jpg" alt="Vintage Brown Leather Watch" class="w-full h-72 object-cover">
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name">Vintage Brown Leather Watch</h3>
+                        <p class="text-2xl font-bold">₹3,499</p>
+                        <div class="text-yellow-500">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- 5 -->
+                <div class="product-card" data-price="4800" data-rating="4">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/watch_samples/steel_blue_sport.jpg" alt="Steel Blue Sports Chronograph" class="w-full h-72 object-cover">
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name">Steel Blue Sports Chronograph</h3>
+                        <p class="text-2xl font-bold">₹4,800</p>
+                        <div class="text-yellow-500">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- 6 -->
+                <div class="product-card" data-price="4100" data-rating="4">
+                    <div class="relative group">
+                        <img src="images/watch_samples/ice_blue.jpg" alt="Ice Blue Minimalist Quartz Watch" class="w-full h-72 object-cover">
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name">Ice Blue Minimalist Quartz</h3>
+                        <p class="text-2xl font-bold">₹4,100</p>
+                        <div class="text-yellow-500">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- 7 -->
+                <div class="product-card" data-price="3750" data-rating="3">
+                    <div class="relative group">
+                        <img src="images/watch_samples/military_green.jpg" alt="Military Green Field Watch" class="w-full h-72 object-cover">
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name">Military Green Field Watch</h3>
+                        <p class="text-2xl font-bold">₹3,750</p>
+                        <div class="text-yellow-500">★★★☆☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- 8 -->
+                <div class="product-card" data-price="2950" data-rating="4">
+                    <div class="relative group">
+                        <img src="images/watch_samples/tropical_print.jpg" alt="Tropical Edition Printed Dial Watch" class="w-full h-72 object-cover">
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name">Tropical Edition Printed Dial</h3>
+                        <p class="text-2xl font-bold">₹2,950</p>
+                        <div class="text-yellow-500">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- 9 -->
+                <div class="product-card" data-price="5500" data-rating="5">
+                    <div class="relative group">
+                        <img src="images/watch_samples/walnut_auto.jpg" alt="Walnut Brown Heritage Automatic" class="w-full h-72 object-cover">
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name">Walnut Brown Heritage Automatic</h3>
+                        <p class="text-2xl font-bold">₹5,500</p>
+                        <div class="text-yellow-500">★★★★★</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- 10 -->
+                <div class="product-card" data-price="4600" data-rating="4">
+                    <div class="relative group">
+                        <img src="images/watch_samples/smoke_grey.jpg" alt="Smoke Grey Tencel Dial Watch" class="w-full h-72 object-cover">
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name">Smoke Grey Tencel Dial</h3>
+                        <p class="text-2xl font-bold">₹4,600</p>
+                        <div class="text-yellow-500">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- 11 -->
+                <div class="product-card" data-price="3850" data-rating="4">
+                    <div class="relative group">
+                        <img src="images/watch_samples/white_ceramic.jpg" alt="White Ceramic Dress Watch" class="w-full h-72 object-cover">
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name">White Ceramic Dress Watch</h3>
+                        <p class="text-2xl font-bold">₹3,850</p>
+                        <div class="text-yellow-500">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- 12 -->
+                <div class="product-card" data-price="2990" data-rating="4">
+                    <div class="relative group">
+                        <img src="images/watch_samples/geo_pattern.jpg" alt="Geo Pattern Dial Summer Edition Watch" class="w-full h-72 object-cover">
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name">Geo Pattern Dial Summer Edition</h3>
+                        <p class="text-2xl font-bold">₹2,990</p>
+                        <div class="text-yellow-500">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- 13 -->
+                <div class="product-card" data-price="4050" data-rating="4">
+                    <div class="relative group">
+                        <img src="images/watch_samples/chambray_blue.jpg" alt="Blue Chambray Texture Dial Watch" class="w-full h-72 object-cover">
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name">Blue Chambray Texture Dial</h3>
+                        <p class="text-2xl font-bold">₹4,050</p>
+                        <div class="text-yellow-500">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- 14 -->
+                <div class="product-card" data-price="6500" data-rating="5">
+                    <div class="relative group">
+                        <img src="images/watch_samples/charcoal_suede.jpg" alt="Charcoal Suede Luxury Automatic Watch" class="w-full h-72 object-cover">
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name">Charcoal Suede Luxury Automatic</h3>
+                        <p class="text-2xl font-bold">₹6,500</p>
+                        <div class="text-yellow-500">★★★★★</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- 15 -->
+                <div class="product-card" data-price="3200" data-rating="4">
+                    <div class="relative group">
+                        <img src="images/watch_samples/rose_gold_seersucker.jpg" alt="Rose Gold Seersucker Edition Watch" class="w-full h-72 object-cover">
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name">Rose Gold Seersucker Edition</h3>
+                        <p class="text-2xl font-bold">₹3,200</p>
+                        <div class="text-yellow-500">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- 16 -->
+                <div class="product-card" data-price="4300" data-rating="4">
+                    <div class="relative group">
+                        <img src="images/watch_samples/winter_plaid.jpg" alt="Winter Plaid Dial Oversized Watch" class="w-full h-72 object-cover">
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name">Winter Plaid Dial Oversized</h3>
+                        <p class="text-2xl font-bold">₹4,300</p>
+                        <div class="text-yellow-500">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- 17 -->
+                <div class="product-card" data-price="6990" data-rating="5">
+                    <div class="relative group">
+                        <img src="images/watch_samples/silk_pattern.jpg" alt="Silk Pattern Premium Edition Watch" class="w-full h-72 object-cover">
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name">Silk Pattern Premium Edition</h3>
+                        <p class="text-2xl font-bold">₹6,990</p>
+                        <div class="text-yellow-500">★★★★★</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- 18 -->
+                <div class="product-card" data-price="3050" data-rating="4">
+                    <div class="relative group">
+                        <img src="images/watch_samples/sky_blue_poplin.jpg" alt="Sky Blue Poplin Dial Quartz Watch" class="w-full h-72 object-cover">
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name">Sky Blue Poplin Dial Quartz</h3>
+                        <p class="text-2xl font-bold">₹3,050</p>
+                        <div class="text-yellow-500">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- 19 -->
+                <div class="product-card" data-price="5200" data-rating="4">
+                    <div class="relative group">
+                        <img src="images/watch_samples/midnight_knit.jpg" alt="Midnight Black Knit-Strap Watch" class="w-full h-72 object-cover">
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name">Midnight Black Knit-Strap Watch</h3>
+                        <p class="text-2xl font-bold">₹5,200</p>
+                        <div class="text-yellow-500">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- 20 -->
+                <div class="product-card" data-price="5999" data-rating="4">
+                    <div class="relative group">
+                        <img src="images/watch_samples/stealth_black.jpg" alt="Stealth Black Tactical Watch" class="w-full h-72 object-cover">
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="product-name">Stealth Black Tactical Watch</h3>
+                        <p class="text-2xl font-bold">₹5,999</p>
+                        <div class="text-yellow-500">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg">Add to Cart</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>

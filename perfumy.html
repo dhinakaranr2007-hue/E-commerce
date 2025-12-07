@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfume - GRID LUXE Collection</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* Product Page Specific Styles (Maintains bright aesthetic) */
+        body {
+            background-color: #f9fafb;
+            color: #1f2937;
+        }
+        .product-header {
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+        }
+        .product-card {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            opacity: 1; 
+            transform: none;
+        }
+        /* New style for products hidden by filter */
+        .hidden-product {
+            display: none;
+        }
+    </style>
+</head>
+<body data-page="product-list-simple">
+    <header class="product-header bg-white py-4 border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
+            <a href="index.html" class="back-link text-gray-600 hover:text-black text-sm font-medium">
+                &larr; Back to Categories
+            </a>
+           <h1 class="text-3xl font-extrabold text-gray-900 font-serif">GRID LUXE Perfume Collection</h1>
+            <div class="w-64"></div> 
+        </div>
+    </header>
+
+    <main class="product-catalog max-w-7xl mx-auto py-8 px-4 sm:px-6 lg:px-8">
+        
+        <div class="filter-controls mb-8 p-4 bg-white shadow-lg rounded-lg border border-gray-100 flex flex-col md:flex-row justify-between items-center gap-4">
+            
+            <div class="w-full md:w-1/3">
+                <div class="relative">
+                    <input type="text" id="product-search" placeholder="Search product names..." class="w-full pl-10 pr-4 py-2 border border-gray-300 rounded-lg focus:ring-1 focus:ring-gray-900 focus:border-gray-900 transition duration-200">
+                    <i class="fas fa-search absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400"></i>
+                </div>
+            </div>
+
+            <div class="w-full md:w-1/4">
+                <select id="price-filter" class="w-full p-2 border border-gray-300 rounded-lg bg-white appearance-none focus:ring-1 focus:ring-gray-900 focus:border-gray-900">
+    <option value="all">Filter by Price Range</option>
+    <option value="low">Under ₹3,000</option>
+    <option value="mid">₹3,000 - ₹6,000</option>
+    <option value="high">Over ₹6,000</option>
+</select>
+</div>
+
+            <div class="w-full md:w-1/4">
+                <select id="rating-filter" class="w-full p-2 border border-gray-300 rounded-lg bg-white appearance-none focus:ring-1 focus:ring-gray-900 focus:border-gray-900">
+                    <option value="all">Filter by Rating</option>
+                    <option value="5">★★★★★ Only</option>
+                    <option value="4">★★★★☆ & Up</option>
+                    <option value="3">★★★☆☆ & Up</option>
+                </select>
+            </div>
+            
+        </div>
+        <section class="product-grid" id="product-list">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+            
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="12500" data-rating="5">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/perfume_samples/santal_cedar_edp.jpg" alt="Santal & Cedar EDP" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="text-lg font-semibold text-gray-900 truncate">Santal & Cedar EDP (100ml)</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹12,500</p>
+                        <div class="text-yellow-500 mb-3">★★★★★</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="4800" data-rating="4">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/perfume_samples/bergamot_cologne.jpg" alt="Italian Bergamot Cologne" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="text-lg font-semibold text-gray-900 truncate">Italian Bergamot Eau De Cologne (50ml)</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹4,800</p>
+                        <div class="text-yellow-500 mb-3">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="35000" data-rating="5">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/perfume_samples/oud_immortel.jpg" alt="Oud Immortel Parfum" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="text-lg font-semibold text-gray-900 truncate">Oud Immortel Parfum (75ml)</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹35,000</p>
+                        <div class="text-yellow-500 mb-3">★★★★★</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="18900" data-rating="4">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/perfume_samples/vetiver_smoke.jpg" alt="Vetiver Smoke EDP" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="text-lg font-semibold text-gray-900 truncate">Vetiver Smoke Eau De Parfum (100ml)</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹18,900</p>
+                        <div class="text-yellow-500 mb-3">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="3950" data-rating="3">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/perfume_samples/amber_aftershave.jpg" alt="Amber Woods Aftershave" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="text-lg font-semibold text-gray-900 truncate">Amber Woods Aftershave Balm (150ml)</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹3,950</p>
+                        <div class="text-yellow-500 mb-3">★★★☆☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="9900" data-rating="4">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/perfume_samples/white_tea_edt.jpg" alt="White Tea & Ginger EDT" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="text-lg font-semibold text-gray-900 truncate">White Tea & Ginger Eau De Toilette (125ml)</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹9,900</p>
+                        <div class="text-yellow-500 mb-3">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="28700" data-rating="5">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/perfume_samples/leather_spice_parfum.jpg" alt="Leather & Spice Parfum" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="text-lg font-semibold text-gray-900 truncate">Leather & Spice Parfum (50ml)</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹28,700</p>
+                        <div class="text-yellow-500 mb-3">★★★★★</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="2100" data-rating="4">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/perfume_samples/aquatic_mint_spray.jpg" alt="Aquatic Mint Body Spray" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="text-lg font-semibold text-gray-900 truncate">Aquatic Mint Body Spray (200ml)</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹2,100</p>
+                        <div class="text-yellow-500 mb-3">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="45000" data-rating="5">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/perfume_samples/vanilla_musk_elixir.jpg" alt="Vanilla Musk Elixir" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="text-lg font-semibold text-gray-900 truncate">Vanilla Musk Elixir De Parfum (30ml)</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹45,000</p>
+                        <div class="text-yellow-500 mb-3">★★★★★</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="14900" data-rating="4">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/perfume_samples/rose_patchouli_edp.jpg" alt="Rose Patchouli EDP" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="text-lg font-semibold text-gray-900 truncate">Rose Patchouli Eau De Parfum (100ml)</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹14,900</p>
+                        <div class="text-yellow-500 mb-3">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="22300" data-rating="5">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/perfume_samples/spicy_incense.jpg" alt="Spicy Incense EDP" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="text-lg font-semibold text-gray-900 truncate">Spicy Incense Eau De Parfum (75ml)</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹22,300</p>
+                        <div class="text-yellow-500 mb-3">★★★★★</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="6100" data-rating="4">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/perfume_samples/fig_cassis_edt.jpg" alt="Fig & Cassis EDT" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="text-lg font-semibold text-gray-900 truncate">Fig & Cassis Eau De Toilette (100ml)</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹6,100</p>
+                        <div class="text-yellow-500 mb-3">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="3400" data-rating="4">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/perfume_samples/lavender_sage_cologne.jpg" alt="Lavender & Clary Sage EDC" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="text-lg font-semibold text-gray-900 truncate">Lavender & Clary Sage EDC (150ml)</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹3,400</p>
+                        <div class="text-yellow-500 mb-3">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="39900" data-rating="5">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/perfume_samples/dark_vanilla_absolute.jpg" alt="Dark Vanilla Absolute" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="text-lg font-semibold text-gray-900 truncate">Dark Vanilla Absolute Parfum (50ml)</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹39,900</p>
+                        <div class="text-yellow-500 mb-3">★★★★★</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="2900" data-rating="4">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/perfume_samples/summer_citrus_mist.jpg" alt="Summer Citrus Mist" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="text-lg font-semibold text-gray-900 truncate">Summer Citrus Body Mist (250ml)</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹2,900</p>
+                        <div class="text-yellow-500 mb-3">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:scale-[1.02]" data-price="5100" data-rating="4">
+                    <div class="relative overflow-hidden group">
+                        <img src="images/perfume_samples/solid_cologne_cypress.jpg" alt="Cypress & Incense Solid Cologne" class="w-full h-72 object-cover">
+                        <span class="hover-text opacity-0 group-hover:opacity-100 font-semibold text-lg bg-gray-900/50 text-white p-2 rounded">Quick View</span>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="text-lg font-semibold text-gray-900 truncate">Cypress & Incense Solid Cologne (15g)</h3>
+                        <p class="text-2xl font-bold text-gray-900 my-1">₹5,100</p>
+                        <div class="text-yellow-500 mb-3">★★★★☆</div>
+                        <button class="w-full py-2 bg-gray-900 text-white rounded-lg font-medium hover:bg-gray-700 transition duration-200">Add to Cart</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+    <script src="main.js"></script>
+</body>
+</html>
